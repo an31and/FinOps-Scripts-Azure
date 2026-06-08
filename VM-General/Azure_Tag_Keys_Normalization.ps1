@@ -131,35 +131,9 @@ $enablePerSubscriptionCsv = $true  # Set to $true to create individual CSV files
 # Define an array of target subscription IDs with robust initialization
 try {
     $targetSubscriptionIds = @(
-    '49e75db9-a693-4d62-8918-8a23f3a8d223', # Business Unit: BBP-Admin-2118
-    '8b1dcd79-290b-4175-9a83-8cea918ff502', # Business Unit: C&M First Services-2222
-    '067dc729-fea0-4334-9adc-3ef9831fd9ab', # Business Unit: Gehring-2131
-    '6b26c495-0e56-4312-a413-29b09322ea0a', # Business Unit: Innovative Risk Management-2127
-    '57ad0723-5150-4e25-9a7d-6f14df89a3b9', # Business Unit: International Excess-1923
-    '014eb086-a51f-448e-97bc-b5612757b5c8', # Business Unit: Maritime Program Group-1917
-    '10f24912-468d-4b89-a149-544f095ed41e', # Business Unit: Meridian-2006
-    '6876ebae-b899-403b-9cde-2366a8861571', # Business Unit: One80-Non-Prod
-    '917396a1-7c3c-49ac-a7ae-7f6cffd2d60d', # Business Unit: One80-Public
-    '3d67ac9d-2fb1-40f2-bc8a-1cd6cfe73640', # Business Unit: OrchestrateHR-2319
-    '7279fd04-194a-4abf-84da-33a05f53e6be', # Business Unit: Pearl-2129
-    '3663e8f4-43df-4b87-901c-bac73de88b85', # Business Unit: Relation Education Solutions-2224
-    'acef151b-7219-4acc-8322-ee010ee50355', # Business Unit: SelmanCo-2122
-    '0217bc03-9813-4441-875e-deeed74e960b', # Business Unit: Technology Integration Group
-    'e84720d6-9773-4d4c-a48c-1468e5b88138', # Non-Prod Landing Zones
-    '7cdf98d4-b5df-49b5-9c4c-d60d99b2f698', # One80
-    '9f8bbae5-4b23-438c-abff-adaba2439d1e', # One80-SFTP
-    '1acf758d-fdec-4ddd-8665-bfc0013776c0', # One80:Dev/Test
-    '329267ba-8ba6-4fa3-ac75-44b03cfe34fd', # One80:IRM:Dev/Test
-    '31b2963d-bd9e-495c-801c-9036f4e686c5', # One80:MGMT
-    'c9857fe4-7030-4399-b483-26a0016df776', # One80:Montage:Dev/Test
-    '280889cf-1c7d-445f-a7f9-ad1c6b0a2791', # One80:Pearl:Dev/Test
-    '581c89a1-9975-4071-b458-1c2d83db019b', # One80:Safeware:Dev/Test
-    'cc862104-b766-47f0-a13f-a85a78b2492a', # One80:Safeware:Prod-2012
-    'dc113750-b09c-491c-8a0f-6ccf0e8b01e7', # One80:Van Wagenen:Dev/Test
-    '060e0360-1cbe-4981-b854-27c251c51ef7', # Platform
-    '4ae5cdf2-fc5a-4f3c-8f38-4a25b9d35cba', # Prod Landing Zones
-    '9ff7f281-5a7a-4050-8835-1d89c4d9aa24', # Prod Management
-    '02b51d89-deb0-4a99-8408-0df2ebc78a36'  # Selman: Dev/Test
+    '19e75db9-a693-4d62-8918-8a23f3a8d444', # Business Unit: PROD-APP1
+    '8b1d4562-290b-4175-9a83-8cea918ff555', # Business Unit: QA
+    '02b51d44-deb0-4a99-8408-0df2ebc78666'  # Selman: Dev/Test
 )
     
     # Debug: Verify subscription array is loaded
